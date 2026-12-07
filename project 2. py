@@ -1,0 +1,14 @@
+#My Personal Goals
+import keyword
+input("Enter your name:")
+input("Enter your skill:")
+input("Enter your target month:")
+daily_time=30
+print("\n""My Personal Goal PLan""\n")
+print("1) Wake up at 6am in the morning ")
+print("2) Get ready for school and play cricket in the meantime with friends")
+print("After coming from school play for an hour or 2")
+print("Go to coaching class on sunday")
+print("keep a schedule on your goal , ",)
+print(end="succeed it""\n")
+print(keyword.kwlist)
